@@ -21,15 +21,23 @@ But I still have to plan. It is part of my job, and technology is my passion. I 
 
 So here is my question. If you work in Asia, and you cannot know when AGI arrives, what should you do on Monday?
 
+![A CTO on a Singapore rooftop at dusk, looking at a rising sun made of circuits](/assets/images/agi-cto-hero.jpg)
+
 ## First, look at what is already true
 
 You do not need to believe in AGI to see three things.
 
 **Models get much better every two to six months.** Two years ago, most AI products were chat windows. Now models reason before they answer. Coding agents open files, run tests and fix their own mistakes. Models can use a computer. The jump did not come only from bigger models. It came from giving models tools, context, a harness and time to work.
 
+![A staircase from a simple chat bubble up to an AI agent using a computer, with tools, a harness, time and documents around it](/assets/images/agi-model-pace.jpg)
+
 **Power is now the limit, not chips.** Every serious AI infrastructure talk I am in now starts with megawatts. Singapore has very little land and power for data centres. So capacity moves to Johor, Batam, Thailand and Indonesia. Our region is part of the AI supply chain, whether we planned it or not.
 
+![Power cables cross the strait from a crowded city to data centres and a substation on the other side](/assets/images/agi-power-limit.jpg)
+
 **Companies are far behind the models.** Most enterprises I meet are still in pilots. They have one or two use cases in production, if any. Many are still building (or vibe-coding) an AI gateway, or piloting one, for small internal uses. The model is rarely the problem. The problem is data quality, AI literacy, access rights, process owners, procurement and trust in AI. A model that passes a PhD-level exam still cannot fix five years of bad data in a CRM.
+
+![A rocket ready to launch on one cliff, an office buried in files, locks and queues on the other, joined by a fragile rope bridge](/assets/images/agi-companies-behind.jpg)
 
 ## Asia's role is not to build the biggest model
 
@@ -39,11 +47,15 @@ Our job is different. We take these models and make them do real work. We do it 
 
 We also live between the US and China. A company here may use a US cloud and a Chinese model in the same week. Export controls, data residency and "sovereign AI" rules are not theory for us. They decide which model a bank in Jakarta or a telco in Bangkok is allowed to use.
 
+![Light beams from two far continents meet over Southeast Asia, where people weave them into a port, a bank, a hospital and a telco tower](/assets/images/agi-asia-between.jpg)
+
 So the question for a CTO in Asia is not "will AGI come?" It is "when better models come, will my company be ready to use them?"
 
 ## What I would do on Monday
 
 **1. Build for the model you will have next year.** Do not build big workarounds for the weak points of today's model. They will be gone in six months. Build the parts that last: clean data, good evaluations, context engineering (such as GoPomelo Brain), guardrails and logs. Then swap in the better model when it comes.
+
+![A crane lifts a new AI core onto a building whose foundations are data, evaluations, context, guardrails and logs, while the old core is wheeled away](/assets/images/agi-build-foundations.jpg)
 
 **2. Invest in the boring work.** Integration, data clean-up, access control and change management. This is where the value is stuck today. It is hard, slow work. That is why it is a moat. A team that is good at it stays useful no matter which lab wins.
 
