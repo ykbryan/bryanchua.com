@@ -10,6 +10,7 @@ Bryan Chua is CTO at GoPomelo and Digital China Group, and co-builder of Routero
 
 ## AI Strategy
 
+- [What a CTO in Asia Should Do About AGI](https://bryanchua.com/strategy/2026/12/03/what-a-cto-in-asia-should-do-about-agi/): Nobody knows when AGI arrives, but a CTO still has to plan. Six moves: build for next year's model, invest in the boring work, keep model choice open, teach people to work with agents, plan for power and place, and measure results, not pilots.
 - [The Operator Moat, Part 2: The Moat Is the Harness, Not the Model](https://bryanchua.com/strategy/2026/06/28/the-operator-moat-part-2-harness-not-model/): Better models erode the platform layer and amplify the harness layer — that asymmetry is the whole strategy. The durable advantage is the operator and the reusable harness, not the model.
 - [When AI Builds AI: Why the Real Moat Is Becoming a Better Operator](https://bryanchua.com/strategy/2026/06/21/when-ai-builds-ai-operator-moat/): Recursive self-improvement, Claude authoring 80% of Anthropic's merged code, and why durable advantage is operator skill — knowing how to direct AI — not owning the model.
 - [Two Roads, One Destination: Product Engineering vs Business Engineering](https://bryanchua.com/strategy/2026/04/30/product-vs-business-engineering/): How Singtel engineers growth through capital and acquisitions while Notion does it through product signals — the same game played with different instruments.
