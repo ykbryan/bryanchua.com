@@ -1,4 +1,5 @@
 ---
+date: 2026-12-03 01:00:00 +0800
 title: "What a CTO in Asia Should Do About AGI"
 description: "Nobody knows when AGI arrives, but a CTO still has to plan. Six things I would do on Monday, from building for next year's model to measuring results, not pilots."
 categories:
