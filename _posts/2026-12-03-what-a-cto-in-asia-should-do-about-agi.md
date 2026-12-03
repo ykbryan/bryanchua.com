@@ -47,13 +47,13 @@ So the question for a CTO in Asia is not "will AGI come?" It is "when better mod
 
 ## What I would do on Monday
 
-**1. Build for the model you will have next year.** Do not build big workarounds for the weak points of today's model. They will be gone in six months. Build the parts that last: clean data, good evaluations, context engineering (such as GoPomelo Brain), guardrails and logs. Then swap in the better model when it comes.
+**1. Build for the model you will have next year.** Do not build big workarounds for the weak points of today's model. They will be gone in six months. Build the parts that last: clean data, good evaluations, context engineering (such as [GoPomelo Brain](/tech/2026/10/09/inside-our-ai-agents-with-gopomelo-brain/)), guardrails and logs. Then swap in the better model when it comes.
 
 ![A crane lifts a new AI core onto a building whose foundations are data, evaluations, context, guardrails and logs, while the old core is wheeled away](/assets/images/agi-build-foundations.jpg)
 
 **2. Invest in the boring work.** Integration, data clean-up, access control and change management. This is where the value is stuck today. It is hard, slow work. That is why it is a moat. A team that is good at it stays useful no matter which AI lab wins.
 
-**3. Keep your model choice open.** Do not tie your company to one lab or one cloud. In Asia, the rules can change faster than the models. Design so that you can move between providers, and between public and private deployment, without a rewrite. This is why I have put a lot of effort into both an AI gateway and context engineering. With them, I can switch the model and the context later.
+**3. Keep your model choice open.** Do not tie your company to one lab or one cloud. In Asia, the rules can change faster than the models. Design so that you can move between providers, and between public and private deployment, without a rewrite. This is why I have put a lot of effort into both an [AI gateway](https://www.gopomelo.com/products/gopogate) and context engineering. With them, I can switch the model and the context later.
 
 **4. Teach people to work with agents.** The key skill now is not prompting. It is knowing how to split work into pieces, give an agent the right context, check what it gives back, and decide what stays human. Start with your engineers. Then go to sales, finance and operations. That is also why I run an AI Weekly for the whole company, not just engineers. Anyone can join online and share how they use AI, whether it worked or failed. Both are hard-earned lessons.
 
