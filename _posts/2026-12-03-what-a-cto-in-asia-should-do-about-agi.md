@@ -51,7 +51,7 @@ So the question for a CTO in Asia is not "will AGI come?" It is "when better mod
 
 ![A crane lifts a new AI core onto a building whose foundations are data, evaluations, context, guardrails and logs, while the old core is wheeled away](/assets/images/agi-build-foundations.jpg)
 
-**2. Invest in the boring work.** Integration, data clean-up, access control and change management. This is where the value is stuck today. It is hard, slow work. That is why it is a moat. A team that is good at it stays useful no matter which lab wins.
+**2. Invest in the boring work.** Integration, data clean-up, access control and change management. This is where the value is stuck today. It is hard, slow work. That is why it is a moat. A team that is good at it stays useful no matter which AI lab wins.
 
 **3. Keep your model choice open.** Do not tie your company to one lab or one cloud. In Asia, the rules can change faster than the models. Design so that you can move between providers, and between public and private deployment, without a rewrite. This is why I have put a lot of effort into both an AI gateway and context engineering. With them, I can switch the model and the context later.
 
